@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Builder</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Resume Builder</h1>
+
+<form id="resumeForm">
+
+    <fieldset>
+        <legend>Personal Info</legend>
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="tel" id="phone" placeholder="Phone" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>About Me</legend>
+        <textarea id="aboutme" placeholder="Write about yourself"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend>Education</legend>
+        <textarea id="education"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend>Experience</legend>
+        <textarea id="experience"></textarea>
+    </fieldset>
+
+    <fieldset>
+        <legend>Skills</legend>
+        <textarea id="skills"></textarea>
+    </fieldset>
+    <fieldset>
+    <legend>Projects</legend>
+    <textarea id="projects"></textarea>
+</fieldset>
+
+<fieldset>
+    <legend>Certifications</legend>
+    <textarea id="certifications"></textarea>
+</fieldset>
+
+<fieldset>
+    <legend>Links</legend>
+    <textarea id="links" placeholder="GitHub, LinkedIn, Portfolio"></textarea>
+</fieldset>
+
+<fieldset>
+    <legend>Hobbies</legend>
+    <textarea id="hobbies"></textarea>
+</fieldset>
+
+    
+
+    <button type="submit">Generate Resume</button>
+</form>
+
+<div id="resumeOutput"></div>
+
+<button id="downloadBtn" style="display:none;">Download PDF</button>
+
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</body>
+</html>
